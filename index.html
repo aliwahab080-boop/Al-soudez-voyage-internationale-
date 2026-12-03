@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Al Soudez Voyage Internationale - Niamey</title>
+<style>
+body{font-family:Arial,sans-serif;margin:0;background:#f5f5f5;color:#222}
+header{background:#0b2a5b;color:#fff;padding:25px 16px;text-align:center}
+.logo{font-size:42px} header h1{margin:5px 0;font-size:26px} header h1 span{color:#d4af37}
+.slogan{color:#d4af37;font-weight:700}
+.nav{display:flex;gap:8px;overflow-x:auto;padding:12px;background:#fff;position:sticky;top:0;border-bottom:1px solid #ddd}
+.nav a{white-space:nowrap;text-decoration:none;background:#eee;color:#222;padding:11px 14px;border-radius:20px;font-weight:700;font-size:13px}
+.card{background:#fff;border-radius:14px;padding:14px;margin:14px;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.emoji{font-size:60px;text-align:center;background:#eef2ff;border-radius:10px;padding:18px 0}
+.emoji.gold{background:#fff8e1} .emoji.green{background:#e8f5e9}
+.price{color:#0b2a5b;font-weight:800;font-size:20px}
+.btn{display:block;text-align:center;background:#25D366;color:#fff;padding:14px;border-radius:10px;text-decoration:none;font-weight:800;margin-top:10px}
+.btn.blue{background:#0b2a5b} .btn.gold{background:#d4af37;color:#222}
+input,select,textarea{width:100%;padding:12px;margin:6px 0;border:1px solid #ddd;border-radius:10px;box-sizing:border-box}
+h2{color:#0b2a5b;padding:0 14px} .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0 14px}
+@media(max-width:600px){.grid{grid-template-columns:1fr}}
+table{width:100%;border-collapse:collapse;font-size:14px} td,th{border-bottom:1px solid #eee;padding:8px;text-align:left}
+</style>
+</head>
+<body>
+<header><div class="logo">✈️🕋🚌</div><h1>AL <span>SOUDEZ</span> VOYAGE INTERNATIONALE</h1><div class="slogan">Voyagez avec Confiance - Niamey, Niger</div><p>WhatsApp : +227 99 96 37 77</p></header>
+<div class="nav">
+<a href="#accueil">Accueil</a>
+<a href="#espace">Espace Client</a>
+<a href="#billets">Billets</a>
+<a href="#visa">Visa Pays / Ville</a>
+<a href="#hotels">Hotels</a>
+<a href="#pelerinage">Pèlerinage</a>
+<a href="#historique">Historique</a>
+</div>
+
+<h2 id="accueil">Bienvenue - Nos Services</h2>
+<div class="grid">
+<div class="card"><div class="emoji">🚌</div><h3>Billets Bus</h3><p>STM, RIMBO, Sonitrave, Nizar, Amana VIP, Salim</p></div>
+<div class="card"><div class="emoji">✈️</div><h3>Billets Avion</h3><p>Ethiopian, ASKY, Saudia, Air France, Turkish, Royal Air Maroc</p></div>
+<div class="card"><div class="emoji">🛂</div><h3>Visa</h3><p>Tous pays, toutes villes</p></div>
+<div class="card"><div class="emoji">🏨</div><h3>Hotels</h3><p>Mecque, Médine, Dubai, Niamey, Paris, Istanbul</p></div>
+<div class="card"><div class="emoji">🕋</div><h3>Pèlerinage Mecque</h3><p>Hajj & Omra</p></div>
+<div class="card"><div class="emoji">⛪</div><h3>Pèlerinage Rome</h3><p>Vatican - Rome</p></div>
+</div>
+
+<h2 id="espace">👤 Espace Client - Enregistrement</h2>
+<div class="card">
+<p><b>Crée ton compte client.</b> Remplis et envoie sur WhatsApp.</p>
+<label>Nom et Prénom</label><input id="nom" placeholder="Ex: Moussa Abdou">
+<label>Téléphone WhatsApp</label><input id="tel" placeholder="Ex: 99 96 37 77">
+<label>N° Passeport</label><input id="pass" placeholder="Ex: 12345678">
+<label>Destination</label><select id="dest"><option>Mecque - Omra</option><option>Mecque - Hajj</option><option>Rome - Vatican</option><option>Dubai</option><option>Paris - France</option><option>Istanbul - Turquie</option><option>Cotonou</option><option>Autre</option></select>
+<label>Date de départ</label><input type="date" id="date">
+<label>Message</label><textarea id="msg" placeholder="Je veux réserver..."></textarea>
+<a class="btn" href="#" onclick="var n=document.getElementById('nom').value;var t=document.getElementById('tel').value;var p=document.getElementById('pass').value;var d=document.getElementById('dest').value;var da=document.getElementById('date').value;var m=document.getElementById('msg').value;window.location.href='whatsapp://send?phone=22799963777&text='+encodeURIComponent('NOUVEL ENREGISTREMENT - Nom: '+n+' | Tel: '+t+' | Passeport: '+p+' | Destination: '+d+' | Date: '+da+' | Message: '+m);return false;">S'ENREGISTRER SUR WHATSAPP</a>
+  </div><h2 id="billets">🚌✈️ Billets Bus & Avion</h2>
+<div class="grid">
+<div class="card"><div class="emoji">🚌</div><h3>STM</h3><p>Niamey - Maradi - Zinder</p><a class="btn" href="whatsapp://send?phone=22799963777&text=Bonjour%20je%20veux%20billet%20STM">Réserver STM</a></div>
+<div class="card"><div class="emoji">🚌</div><h3>RIMBO</h3><p>Niamey - Tahoua - Agadez</p><a class="btn" href="whatsapp://send?phone=22799963777&text=Bonjour%20je%20veux%20billet%20RIMBO">Réserver RIMBO</a></div>
+<div class="card"><div class="emoji">🚌</div><h3>Sonitrave</h3><p>Toutes villes du Niger</p><a class="btn" href="whatsapp://send?phone=22799963777&text=Bonjour%20je%20veux%20billet%20Sonitrave">Réserver Sonitrave</a></div>
+<div class="card"><div class="emoji">🚌</div><h3>Nizar</h3><p>VIP - Niamey - Maradi - Zinder</p><a class="btn" href="whatsapp://send?phone=22799963777&text=Bonjour%20je%20veux%20billet%20Nizar">Réserver Nizar</a></div>
+<div class="card"><div class="emoji">🚌</div><h3>Amana VIP</h3><p>Luxe - VIP - Wifi</p><a class="btn" href="whatsapp://send?phone=22799963777&text=Bonjour%20je%20veux%20billet%20Amana%20VIP">Réserver Amana VIP</a></div>
+<div class="card"><div class="emoji">🚌</div><h3>Salim</h3><p>Cotonou - Lagos - Lomé</p><a class="btn" href="whatsapp://send?phone=22799963777&text=Bonjour%20je%20veux%20billet%20Salim">Réserver Salim</a></div>
+<div class="card"><div class="emoji">✈️</div><h3>Ethiopian Airlines</h3><p>Addis Abeba - Dubai - USA</p><a class="btn" href="whatsapp://send?phone=22799963777&text=Bonjour%20je%20veux%20billet%20Ethiopian">Réserver</a></div>
+<div class="card"><div class="emoji">✈️</div><h3>ASKY Airlines</h3><p>Lomé - Cotonou - Abidjan</p><a class="btn" href="whatsapp://send?phone=22799963777&text=Bonjour%20je%20veux%20billet%20ASKY">Réserver</a></div><h2 id="hotels">🏨 Liste des Hotels</h2>
+<div class="grid">
+<div class="card"><div class="emoji gold">🏨</div><h3>Hotel La Mecque</h3><p>Proche Haram - Petit déjeuner - Wifi</p><a class="btn blue" href="whatsapp://send?phone=22799963777&text=Bonjour%20Hotel%20La%20Mecque">Réserver</a></div>
+<div class="card"><div class="emoji gold">🏨</div><h3>Hotel Médine</h3><p>Proche Mosquée du Prophète</p><a class="btn blue" href="whatsapp://send?phone=22799963777&text=Bonjour%20Hotel%20Medine">Réserver</a></div>
+<div class="card"><div class="emoji gold">🏨</div><h3>Hotel Dubai</h3><p>Centre-ville - Luxe - Piscine</p><a class="btn blue" href="whatsapp://send?phone=22799963777&text=Bonjour%20Hotel%20Dubai">Réserver</a></div>
+<div class="card"><div class="emoji gold">🏨</div><h3>Hotel Niamey</h3><p>Confort - Wifi - Climatisation</p><a class="btn blue" href="whatsapp://send?phone=22799963777&text=Bonjour%20Hotel%20Niamey">Réserver</a></div>
+<div class="card"><div class="emoji gold">🏨</div><h3>Hotel Istanbul</h3><p>Centre - Proche Aéroport</p><a class="btn blue" href="whatsapp://send?phone=22799963777&text=Bonjour%20Hotel%20Istanbul">Réserver</a></div>
+<div class="card"><div class="emoji gold">🏨</div><h3>Hotel Rome</h3><p>Proche Vatican - Petit déjeuner</p><a class="btn blue" href="whatsapp://send?phone=22799963777&text=Bonjour%20Hotel%20Rome">Réserver</a></div>
+<div class="card"><div class="emoji gold">🏨</div><h3>Hotel Paris</h3><p>Centre - Tour Eiffel</p><a class="btn blue" href="whatsapp://send?phone=22799963777&text=Bonjour%20Hotel%20Paris">Réserver</a></div>
+<div class="card"><div class="emoji gold">🏨</div><h3>Hotel Casablanca</h3><p>Centre - Mosquée Hassan II</p><a class="btn blue" href="whatsapp://send?phone=22799963777&text=Bonjour%20Hotel%20Casablanca">Réserver</a></div>
+</div>
+
+<h2 id="pelerinage">🕋 Pèlerinage - Mecque & Rome</h2>
+<div class="card"><div class="emoji gold">🕋</div><h3>Omra 12 jours - Saudia</h3><p class="price">1 950 000 FCFA</p><p>Visa + Billet + Hotel Mecque & Médine + Transport + Guide</p><a class="btn" href="whatsapp://send?phone=22799963777&text=Bonjour%20je%20veux%20Omra%2012%20jours">Réserver Omra</a></div>
+<div class="card"><div class="emoji gold">🕋</div><h3>Omra 10 jours - EgyptAir</h3><p class="price">1 750 000 FCFA</p><p>Visa + Billet + Hotel + Transport</p><a class="btn" href="whatsapp://send?phone=22799963777&text=Bonjour%20je%20veux%20Omra%2010%20jours">Réserver Omra</a></div>
+<div class="card"><div class="emoji gold">🕋</div><h3>Hajj 25 jours - Saudia</h3
+<div class="card"><div class="emoji">✈️</div><h3>Saudia</h3><p>Djeddah - Médine</p><a class="btn" href="whatsapp://send?phone=22799963777&text
